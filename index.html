@@ -7,43 +7,78 @@
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 680px;
+      max-width: 720px;
       margin: 40px auto;
       padding: 0 20px;
-      line-height: 1.6;
+      line-height: 1.65;
       color: #222;
       background-color: #fafafa;
     }
     header {
-      margin-bottom: 32px;
+      margin-bottom: 36px;
       border-bottom: 1px solid #e0e0e0;
-      padding-bottom: 16px;
+      padding-bottom: 18px;
     }
     h1 {
-      font-size: 1.6rem;
+      font-size: 1.65rem;
       margin: 0 0 8px 0;
+      letter-spacing: -0.01em;
     }
     .subtitle {
-      color: #666;
+      color: #555;
       font-size: 0.95rem;
       margin: 0;
+    }
+    .category-section {
+      margin-bottom: 32px;
+    }
+    .category-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #666;
+      margin: 0 0 12px 4px;
     }
     .app-card {
       background: #fff;
       border: 1px solid #e5e5e5;
       border-radius: 10px;
       padding: 20px 24px;
-      margin-bottom: 20px;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+    .app-card.featured {
+      border-left: 4px solid #0066cc;
+    }
+    .app-header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
     }
     .app-card h2 {
-      font-size: 1.25rem;
-      margin: 0 0 8px 0;
+      font-size: 1.2rem;
+      margin: 0;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background-color: #f0f2f5;
+      color: #444;
+    }
+    .badge.new {
+      background-color: #e6f0ff;
+      color: #0055cc;
     }
     .app-card p {
       margin: 0 0 12px 0;
       color: #444;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
     .links a {
       display: inline-block;
@@ -56,51 +91,97 @@
       text-decoration: underline;
     }
     footer {
-      margin-top: 40px;
+      margin-top: 44px;
       padding-top: 16px;
       border-top: 1px solid #e0e0e0;
       font-size: 0.85rem;
       color: #666;
+    }
+    footer a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
 <body>
   <header>
     <h1>Studio On &amp; On</h1>
-    <p class="subtitle">スポーツ・格闘技・イベント運営や、伝統文化の記録に役立つモバイルアプリを開発しています。</p>
+    <p class="subtitle">物理演算パズルゲームから、スポーツ・格闘技の大会運営、伝統文化の記録まで、日々の体験と創造を支えるモバイルアプリを開発しています。</p>
   </header>
 
   <main>
-    <section class="app-card">
-      <h2>客来一味 〜茶会記メモ〜</h2>
-      <p>裏千家の作法に寄り添う茶会記・道具組メモアプリです。タップ操作での道具入力や歴代宗家・千家十職のプリセット、懐紙のような縦書き会記の画像生成、旧字体・新字体の揺らぎに対応した逆引き検索を搭載しています。</p>
-      <div class="links">
-        <a href="https://sites.google.com/view/simpleintervaltimer-privacy/%E5%AE%A2%E6%9D%A5%E4%B8%80%E5%91%B3-%E8%8C%B6%E4%BC%9A%E8%A8%98%E3%83%A1%E3%83%A2">サポート・プライバシーポリシー</a>
-      </div>
+    <!-- カテゴリー1: パズル・サイエンス -->
+    <section class="category-section">
+      <h2 class="category-title">Puzzle &amp; Science / ゲーム・サイエンス</h2>
+
+      <article class="app-card featured">
+        <div class="app-header">
+          <h2>PRISM BLEND</h2>
+          <span class="badge new">NEW</span>
+          <span class="badge">光学物理パズル</span>
+        </div>
+        <p>反射・屈折・波長分散・RGB加法混色をリアルタイム物理演算で再現した光学パズルゲームです。ミラー・プリズム・凸レンズ・回折格子などを自在に配置して光を操る全7チャプター74ステージに加え、自由に光学実験ができるサンドボックスモードを搭載しています。</p>
+        <div class="links">
+          <a href="https://sites.google.com/view/simpleintervaltimer-privacy/prism-blend">サポート・プライバシーポリシー</a>
+        </div>
+      </article>
     </section>
 
-    <section class="app-card">
-      <h2>OneTap Interval Timer</h2>
-      <p>画面遷移なしで開いてすぐに計測を開始できる、1画面完結型のインターバル＆カウントダウンタイマーです。厳選3つのプリセットと高コントラストな3色LED表示に対応。</p>
-      <div class="links">
-        <a href="https://sites.google.com/view/simpleintervaltimer-privacy/onetap-interval-timer">サポート・プライバシーポリシー</a>
-      </div>
+    <!-- カテゴリー2: スポーツ・大会運営 -->
+    <section class="category-section">
+      <h2 class="category-title">Sports &amp; Event Tools / スポーツ・イベント運営</h2>
+
+      <article class="app-card">
+        <div class="app-header">
+          <h2>Tournament Creator</h2>
+          <span class="badge">大会運営・トーナメント</span>
+        </div>
+        <p>スポーツ大会・武道・格闘技などのトーナメント表（ブラケット）を直感操作で作成・進行管理できるアプリです。同所属の分散配置や3人制「巴戦」、CSV一括登録に対応。</p>
+        <div class="links">
+          <a href="https://sites.google.com/view/simpleintervaltimer-privacy/tournament-creator">サポート・プライバシーポリシー</a>
+        </div>
+      </article>
+
+      <article class="app-card">
+        <div class="app-header">
+          <h2>BJJ Scoreboard</h2>
+          <span class="badge">ブラジリアン柔術</span>
+        </div>
+        <p>ブラジリアン柔術（BJJ）の練習・試合用スコアボード＆タイマーアプリです。ポイント・アドバンテージ・ペナルティの記録と試合時間管理をシンプルに行えます。</p>
+        <div class="links">
+          <a href="https://sites.google.com/view/simpleintervaltimer-privacy/bjj-scoreboard">サポート・プライバシーポリシー</a>
+        </div>
+      </article>
+
+      <article class="app-card">
+        <div class="app-header">
+          <h2>OneTap Interval Timer</h2>
+          <span class="badge">トレーニング・タイマー</span>
+        </div>
+        <p>画面遷移なしで開いてすぐに計測を開始できる、1画面完結型のインターバル＆カウントダウンタイマーです。厳選3つのプリセットと高コントラストな3色LED表示に対応。</p>
+        <div class="links">
+          <a href="https://sites.google.com/view/simpleintervaltimer-privacy/onetap-interval-timer">サポート・プライバシーポリシー</a>
+        </div>
+      </article>
     </section>
 
-    <section class="app-card">
-      <h2>Tournament Creator</h2>
-      <p>スポーツ大会・武道・格闘技などのトーナメント表（ブラケット）を直感操作で作成・進行管理できるアプリです。同所属の分散配置や3人制「巴戦」、CSV一括登録に対応。</p>
-      <div class="links">
-        <a href="https://sites.google.com/view/simpleintervaltimer-privacy/tournament-creator">サポート・プライバシーポリシー</a>
-      </div>
-    </section>
+    <!-- カテゴリー3: 伝統文化・記録 -->
+    <section class="category-section">
+      <h2 class="category-title">Culture &amp; Archive / 伝統文化・記録</h2>
 
-    <section class="app-card">
-      <h2>BJJ Scoreboard</h2>
-      <p>ブラジリアン柔術（BJJ）の練習・試合用スコアボード＆タイマーアプリです。</p>
-      <div class="links">
-        <a href="https://sites.google.com/view/simpleintervaltimer-privacy/bjj-scoreboard">サポート・プライバシーポリシー</a>
-      </div>
+      <article class="app-card">
+        <div class="app-header">
+          <h2>客来一味 〜茶会記メモ〜</h2>
+          <span class="badge">茶道・会記記録</span>
+        </div>
+        <p>裏千家の作法に寄り添う茶会記・道具組メモアプリです。タップ操作での道具入力や歴代宗家・千家十職のプリセット、懐紙のような縦書き会記の画像生成、旧字体・新字体の揺らぎに対応した逆引き検索を搭載しています。</p>
+        <div class="links">
+          <a href="https://sites.google.com/view/simpleintervaltimer-privacy/%E5%AE%A2%E6%9D%A5%E4%B8%80%E5%91%B3-%E8%8C%B6%E4%BC%9A%E8%A8%98%E3%83%A1%E3%83%A2">サポート・プライバシーポリシー</a>
+        </div>
+      </article>
     </section>
   </main>
 
